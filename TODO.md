@@ -1,0 +1,5 @@
+- [ ] Set up Opencode
+- [x] pnpm
+- [ ] turborepo
+- [ ] purse
+- [ ] ui repo
